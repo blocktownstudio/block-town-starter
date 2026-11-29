@@ -1,0 +1,30 @@
+{
+  "name": "block-town-studio-free-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free starter for Block Town Studio: a blocky 3D town engine and a 2-shot sample Short, built with Remotion and three.js.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "tsc": "tsc --noEmit",
+    "still": "remotion still src/index.ts Starter out/starter.png --frame=60 --gl=angle",
+    "render": "remotion render src/index.ts Starter out/starter.mp4 --gl=angle"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.1.2",
+    "@react-three/postprocessing": "3.0.4",
+    "@remotion/cli": "4.0.290",
+    "@remotion/three": "4.0.290",
+    "postprocessing": "6.37.2",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.290",
+    "three": "0.175.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.2",
+    "@types/three": "0.175.0",
+    "typescript": "5.8.3"
+  }
+}

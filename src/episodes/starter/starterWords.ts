@@ -1,0 +1,2 @@
+// Word timings for the starter narration. [display word, start frame @30fps, caption scale]; ends = word end seconds
+export const STARTER = {"hook": {"frames": 155, "words": [["In", 0, 1], ["this", 6, 1], ["town,", 11, 1], ["everybody", 34, 1], ["waves", 42, 1], ["at", 53, 1], ["you.", 59, 1.25], ["Even", 88, 1], ["the", 94, 1], ["people", 99, 1], ["you've", 106, 1], ["never", 113, 1], ["met.", 118, 1.25]], "ends": [0.2, 0.36, 0.66, 1.4, 1.78, 1.98, 2.42, 3.14, 3.3, 3.52, 3.76, 3.94, 4.2]}} as const;

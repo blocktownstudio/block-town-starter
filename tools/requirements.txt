@@ -1,0 +1,3 @@
+# Python 3.10+ for the optional sound script:  pip install -r tools/requirements.txt
+numpy
+scipy

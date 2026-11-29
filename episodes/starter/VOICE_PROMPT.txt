@@ -1,0 +1,2 @@
+SECTION hook:
+In this town, everybody waves at you. Even the people you've never met.
