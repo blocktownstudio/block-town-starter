@@ -49,7 +49,7 @@ Claude reads `CLAUDE.md` and knows the engine rules.
 The full Block Town Studio kit adds the course (10 lessons), the narration and word-timing tools,
 captions and subtitles, the full sound library (112 sounds), finishing and QA tools, and templates.
 
-Get it here: [FULL KIT LINK]
+Get it here: https://blocktownstudio.gumroad.com/l/rrtusw
 
 ## License
 

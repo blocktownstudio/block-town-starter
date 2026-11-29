@@ -27,4 +27,4 @@ It holds the town engine (`src/styles/town/`) and one 2-shot episode (`src/episo
 - New versions get new filenames (v2, v3...). Never overwrite a render the user has reviewed.
 - Never upload, post or publish anything.
 
-The full Block Town Studio kit (10-lesson course, narration, word timing, captions, 112 sounds, finish and QA tools) is available at [FULL KIT LINK].
+The full Block Town Studio kit (10-lesson course, narration, word timing, captions, 112 sounds, finish and QA tools) is available at https://blocktownstudio.gumroad.com/l/rrtusw.
