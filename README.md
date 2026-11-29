@@ -6,8 +6,7 @@ This is the free starter. It has the town engine and one small episode.
 The engine builds the characters, the town, the bright look, the cameras and the pop captions.
 Everything is code. No 3D models, images or sound files to download.
 
-<!-- Add a GIF or screenshot of the Starter here, e.g. docs/starter.gif -->
-> Preview: add a GIF or screenshot here (render one with `npm run still`).
+<img src="docs/starter.jpg" width="270" alt="A frame from the Starter episode: a blocky hero walking down a pastel town street">
 
 ## Quick start
 
